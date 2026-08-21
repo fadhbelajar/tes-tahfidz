@@ -1,0 +1,15 @@
+{
+  "name": "tes-tahfidz",
+  "version": "1.0.0",
+  "description": "E-Tahfidz Al Mawaddah - Pesantren Tahfidz Qur'an Putri Sorong",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
